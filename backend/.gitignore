@@ -1,0 +1,32 @@
+# Dependencies
+# Không đẩy các thư viện đã cài đặt lên vì nó rất nặng, 
+# người khác chỉ cần chạy 'npm install' để tải lại
+node_modules/
+dist/
+build/
+.eslintcache
+
+# Logs
+# Các file nhật ký lỗi khi chạy npm
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment Variables
+# RẤT QUAN TRỌNG: Không bao giờ push file chứa mật khẩu, API key lên Git
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Editor/OS folders
+# Các file cấu hình riêng của VS Code hoặc hệ điều hành
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Optional: Nếu bạn dùng Vite, nó có thể tạo thư mục temp
+.vite/
